@@ -1,0 +1,90 @@
+{
+  "operation": "GET /home/api/geo/place_from_request/",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.eventbrite.com",
+  "method": "GET",
+  "path": "/home/api/geo/place_from_request/",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-csrftoken": null,
+      "x-requested-with": "XMLHttpRequest"
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "apigw-requestid": null,
+        "cache-control": null,
+        "content-length": null,
+        "content-type": "application/json",
+        "date": null,
+        "etag": null,
+        "server": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-eb-origin-id": null,
+        "x-eb-web-build": null,
+        "x-eb-web-digest": null,
+        "x-eb-web-release": null
+      },
+      "setCookies": [
+        "location",
+        "session"
+      ],
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "place": {
+              "type": "object",
+              "fields": {
+                "slug": {
+                  "type": "null"
+                },
+                "placeId": {
+                  "type": "null"
+                },
+                "latitude": {
+                  "type": "number"
+                },
+                "longitude": {
+                  "type": "number"
+                },
+                "currentPlace": {
+                  "type": "null"
+                },
+                "currentPlaceParent": {
+                  "type": "null"
+                },
+                "placeType": {
+                  "type": "null"
+                },
+                "isOnline": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

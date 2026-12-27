@@ -1,0 +1,85 @@
+{
+  "operation": "GET /e/api/:id/me",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.eventbrite.com",
+  "method": "GET",
+  "path": "/e/api/:id/me",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-eb-web-client-release": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "apigw-requestid": null,
+        "cache-control": null,
+        "content-length": null,
+        "content-type": "application/json",
+        "date": null,
+        "etag": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-eb-origin-id": null,
+        "x-eb-web-build": null,
+        "x-eb-web-digest": null,
+        "x-eb-web-release": null
+      },
+      "setCookies": [
+        "session"
+      ],
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "userId": {
+              "type": "null"
+            },
+            "sessionId": {
+              "type": "string"
+            },
+            "guestId": {
+              "type": "string"
+            },
+            "canManageEvent": {
+              "type": "boolean"
+            },
+            "showAccessLink": {
+              "type": "boolean"
+            },
+            "hasLikedEvent": {
+              "type": "boolean"
+            },
+            "countryCode": {
+              "type": "null"
+            },
+            "marketingContact": {
+              "type": "null"
+            },
+            "isOrganizer": {
+              "type": "null"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

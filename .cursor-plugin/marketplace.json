@@ -1,0 +1,16 @@
+{
+  "name": "eventbrite",
+  "owner": {
+    "name": "hoaj"
+  },
+  "metadata": {
+    "description": "Search Eventbrite events by place, keyword and date, and read an event's details."
+  },
+  "plugins": [
+    {
+      "name": "eventbrite",
+      "source": "./",
+      "description": "Search Eventbrite events by place, keyword and date, and read an event's details."
+    }
+  ]
+}

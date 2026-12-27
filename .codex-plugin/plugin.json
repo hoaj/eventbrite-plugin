@@ -1,0 +1,14 @@
+{
+  "name": "eventbrite",
+  "description": "Search Eventbrite events by place, keyword and date, and read an event's details.",
+  "version": "0.1.0",
+  "author": {
+    "name": "hoaj"
+  },
+  "homepage": "https://github.com/hoaj/eventbrite-plugin",
+  "repository": "https://github.com/hoaj/eventbrite-plugin",
+  "keywords": [
+    "eventbrite"
+  ],
+  "skills": "./skills/"
+}

@@ -1,0 +1,205 @@
+{
+  "task": "event-show",
+  "startPath": "/e/:id",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /e/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/e/:id",
+      "file": "GET-e-id.shape.json",
+      "pages": [
+        "/e/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "POST /e/api/eventview",
+      "kind": "rest",
+      "effect": "write",
+      "method": "POST",
+      "host": "www.eventbrite.com",
+      "path": "/e/api/eventview",
+      "file": "POST-e-api-eventview.shape.json",
+      "pages": [
+        "/e/:id"
+      ],
+      "seen": 1,
+      "aborted": 1
+    },
+    {
+      "operation": "GET /home/api/geo/place_from_request/",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/home/api/geo/place_from_request/",
+      "file": "GET-home-api-geo-place_from_request.shape.json",
+      "pages": [
+        "/e/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /consumer-header/api/user",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/consumer-header/api/user",
+      "file": "GET-consumer-header-api-user.shape.json",
+      "pages": [
+        "/e/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /queue_rpc/status/:id",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/queue_rpc/status/:id",
+      "file": "GET-queue_rpc-status-id.shape.json",
+      "pages": [
+        "/e/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /e/api/organizer/:id/profile",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/e/api/organizer/:id/profile",
+      "file": "GET-e-api-organizer-id-profile.shape.json",
+      "pages": [
+        "/e/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /e/api/organizer/:id/follow-status",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/e/api/organizer/:id/follow-status",
+      "file": "GET-e-api-organizer-id-follow-status.shape.json",
+      "pages": [
+        "/e/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /api/v3/events/:id/tracking_beacons/",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/api/v3/events/:id/tracking_beacons/",
+      "file": "GET-api-v3-events-id-tracking_beacons.shape.json",
+      "pages": [
+        "/e/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /e/api/:id/me",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/e/api/:id/me",
+      "file": "GET-e-api-id-me.shape.json",
+      "pages": [
+        "/e/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /e/api/rokt",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/e/api/rokt",
+      "file": "GET-e-api-rokt.shape.json",
+      "pages": [
+        "/e/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /e/api/:id/urgency-signals",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/e/api/:id/urgency-signals",
+      "file": "GET-e-api-id-urgency-signals.shape.json",
+      "pages": [
+        "/e/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "POST /orion/v3/identity/settings",
+      "kind": "rest",
+      "effect": "write",
+      "method": "POST",
+      "host": "www.eventbrite.com",
+      "path": "/orion/v3/identity/settings",
+      "file": "POST-orion-v3-identity-settings.shape.json",
+      "pages": [
+        "/e/:id"
+      ],
+      "seen": 1,
+      "aborted": 1
+    },
+    {
+      "operation": "POST /switchyard/:id",
+      "kind": "rest",
+      "effect": "write",
+      "method": "POST",
+      "host": "www.eventbrite.com",
+      "path": "/switchyard/:id",
+      "file": "POST-switchyard-id.shape.json",
+      "pages": [
+        "/e/:id"
+      ],
+      "seen": 3,
+      "aborted": 3
+    },
+    {
+      "operation": "GET /cm/:id/translations/en.json",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "cdntranscend.eventbrite.com",
+      "path": "/cm/:id/translations/en.json",
+      "file": "cdntranscend.eventbrite.com-GET-cm-id-translations-en.json.shape.json",
+      "pages": [
+        "/e/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

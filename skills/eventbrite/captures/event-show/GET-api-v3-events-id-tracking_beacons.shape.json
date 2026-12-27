@@ -1,0 +1,138 @@
+{
+  "operation": "GET /api/v3/events/:id/tracking_beacons/",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.eventbrite.com",
+  "method": "GET",
+  "path": "/api/v3/events/:id/tracking_beacons/",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-csrftoken": null,
+      "x-requested-with": "XMLHttpRequest"
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "allow": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-length": null,
+        "content-type": "application/json",
+        "cross-origin-opener-policy": null,
+        "date": null,
+        "expires": null,
+        "p3p": null,
+        "pragma": null,
+        "referrer-policy": null,
+        "server": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-permitted-cross-domain-policies": null,
+        "x-ua-compatible": null,
+        "x-xss-protection": null
+      },
+      "setCookies": [
+        "AN",
+        "AS",
+        "SP",
+        "SS",
+        "ebEventToTrack",
+        "session",
+        "stableId"
+      ],
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "tracking_beacons": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "resource_uri": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "tracking_type": {
+                    "type": "string"
+                  },
+                  "event_id": {
+                    "type": "null"
+                  },
+                  "user_id": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "organizer_id": {
+                    "type": "null"
+                  },
+                  "pixel_id": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "public_key": {
+                    "type": "null"
+                  },
+                  "org_id": {
+                    "type": "null"
+                  },
+                  "triggers": {
+                    "type": "object",
+                    "fields": {}
+                  },
+                  "data_preferences": {
+                    "type": "object",
+                    "fields": {}
+                  }
+                }
+              }
+            },
+            "pagination": {
+              "type": "object",
+              "fields": {
+                "object_count": {
+                  "type": "number"
+                },
+                "page_number": {
+                  "type": "number"
+                },
+                "page_size": {
+                  "type": "number"
+                },
+                "page_count": {
+                  "type": "number"
+                },
+                "has_more_items": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

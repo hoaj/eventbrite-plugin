@@ -1,0 +1,9 @@
+{
+  "generatedWith": "0.35.6",
+  "maintainer": "hoaj",
+  "pluginDir": ".",
+  "tagPrefix": "v",
+  "skills": {
+    "eventbrite": "0.35.6"
+  }
+}

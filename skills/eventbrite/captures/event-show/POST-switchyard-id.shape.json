@@ -1,0 +1,359 @@
+{
+  "operation": "POST /switchyard/:id",
+  "kind": "rest",
+  "effect": "write",
+  "resourceType": "fetch",
+  "host": "www.eventbrite.com",
+  "method": "POST",
+  "path": "/switchyard/:id",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-pico-auth": null
+    },
+    "body": {
+      "kind": "json",
+      "shape": {
+        "type": "object",
+        "fields": {
+          "events": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "fields": {
+                "event_id": {
+                  "type": "string"
+                },
+                "event_name": {
+                  "type": "string"
+                },
+                "payload": {
+                  "type": "object",
+                  "fields": {
+                    "ping_type": {
+                      "type": "string"
+                    },
+                    "search_id": {
+                      "type": "string"
+                    },
+                    "slate_source": {
+                      "type": "string"
+                    },
+                    "score_mode": {
+                      "type": "string"
+                    },
+                    "edge_is_bot": {
+                      "type": "boolean"
+                    },
+                    "served_score_mode": {
+                      "type": "string"
+                    },
+                    "surface": {
+                      "type": "string"
+                    },
+                    "path": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    },
+                    "banner_variant": {
+                      "type": "string"
+                    },
+                    "trigger": {
+                      "type": "string"
+                    },
+                    "regimes_source": {
+                      "type": "string"
+                    },
+                    "is_opt_out": {
+                      "type": "boolean"
+                    },
+                    "airgap_regimes": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "search_string": {
+                      "type": "string"
+                    },
+                    "search_filters": {
+                      "type": "object",
+                      "fields": {
+                        "tags": {
+                          "type": "array"
+                        },
+                        "dates": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "date_range": {
+                          "type": "object",
+                          "fields": {
+                            "from": {
+                              "type": "null"
+                            },
+                            "to": {
+                              "type": "null"
+                            }
+                          }
+                        },
+                        "price": {
+                          "type": "null"
+                        },
+                        "languages": {
+                          "type": "array"
+                        },
+                        "special": {
+                          "type": "array"
+                        },
+                        "online_only": {
+                          "type": "boolean"
+                        },
+                        "page": {
+                          "type": "number"
+                        },
+                        "sort": {
+                          "type": "null"
+                        }
+                      }
+                    },
+                    "search_location": {
+                      "type": "string"
+                    },
+                    "listings_variant": {
+                      "type": "string"
+                    },
+                    "eb_event_id": {
+                      "type": "string",
+                      "format": "numeric"
+                    },
+                    "is_shareable": {
+                      "type": "boolean"
+                    },
+                    "tracking_origin": {
+                      "type": "string"
+                    },
+                    "source": {
+                      "type": "string"
+                    },
+                    "experiment_name": {
+                      "type": "string"
+                    },
+                    "experiment_arm": {
+                      "type": "string"
+                    },
+                    "is_low_stat_creator": {
+                      "type": "boolean"
+                    },
+                    "stats_hidden": {
+                      "type": "boolean"
+                    },
+                    "displayed_stat_count": {
+                      "type": "number"
+                    },
+                    "organizer_id": {
+                      "type": "string",
+                      "format": "numeric"
+                    },
+                    "num_followers": {
+                      "type": "number"
+                    },
+                    "num_events": {
+                      "type": "number"
+                    },
+                    "hosting_since": {
+                      "type": "number"
+                    },
+                    "total_attendees": {
+                      "type": "number"
+                    },
+                    "eb_web_build_id": {
+                      "type": "string"
+                    }
+                  },
+                  "optional": [
+                    "airgap_regimes",
+                    "banner_variant",
+                    "displayed_stat_count",
+                    "eb_event_id",
+                    "eb_web_build_id",
+                    "edge_is_bot",
+                    "experiment_arm",
+                    "experiment_name",
+                    "hosting_since",
+                    "is_low_stat_creator",
+                    "is_opt_out",
+                    "is_shareable",
+                    "listings_variant",
+                    "num_events",
+                    "num_followers",
+                    "organizer_id",
+                    "path",
+                    "ping_type",
+                    "regimes_source",
+                    "score_mode",
+                    "search_filters",
+                    "search_id",
+                    "search_location",
+                    "search_string",
+                    "served_score_mode",
+                    "slate_source",
+                    "source",
+                    "stats_hidden",
+                    "surface",
+                    "total_attendees",
+                    "tracking_origin",
+                    "trigger",
+                    "url"
+                  ]
+                },
+                "identifiers": {
+                  "type": "object",
+                  "fields": {
+                    "local_storage_id": {
+                      "type": "string"
+                    },
+                    "session_storage_id": {
+                      "type": "string"
+                    },
+                    "cookie_storage_id": {
+                      "type": "string"
+                    },
+                    "public_eb_user_id": {
+                      "type": "null"
+                    },
+                    "public_eb_organization_id": {
+                      "type": "null"
+                    },
+                    "eb_organization_created_at": {
+                      "type": "null"
+                    },
+                    "stable_id": {
+                      "type": "union",
+                      "anyOf": [
+                        {
+                          "type": "null"
+                        },
+                        {
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "heap_user_id": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "context": {
+                  "type": "object",
+                  "fields": {
+                    "device_browser": {
+                      "type": "string"
+                    },
+                    "device_os": {
+                      "type": "string"
+                    },
+                    "device_os_version": {
+                      "type": "string"
+                    },
+                    "device_type": {
+                      "type": "string"
+                    },
+                    "language": {
+                      "type": "string"
+                    },
+                    "locale": {
+                      "type": "string"
+                    },
+                    "session_id": {
+                      "type": "string"
+                    },
+                    "sdk_version": {
+                      "type": "string"
+                    },
+                    "timezone_daylight_saving": {
+                      "type": "boolean"
+                    },
+                    "timezone_name": {
+                      "type": "string"
+                    },
+                    "timezone_seconds": {
+                      "type": "number"
+                    },
+                    "user_agent": {
+                      "type": "string"
+                    },
+                    "app_name": {
+                      "type": "string"
+                    },
+                    "environment": {
+                      "type": "string"
+                    },
+                    "is_bot": {
+                      "type": "boolean"
+                    },
+                    "has_webdriver": {
+                      "type": "boolean"
+                    },
+                    "eb_bsp_sdk_version": {
+                      "type": "string"
+                    },
+                    "landing_url": {
+                      "type": "string"
+                    },
+                    "landing_path": {
+                      "type": "string"
+                    },
+                    "landing_page_info": {
+                      "type": "object",
+                      "fields": {}
+                    },
+                    "persistent": {
+                      "type": "object",
+                      "fields": {}
+                    },
+                    "edge_is_bot": {
+                      "type": "boolean"
+                    }
+                  },
+                  "optional": [
+                    "edge_is_bot"
+                  ]
+                },
+                "event_timestamp": {
+                  "type": "string",
+                  "format": "datetime"
+                }
+              }
+            }
+          },
+          "delta": {
+            "type": "number"
+          },
+          "last_event_timestamp": {
+            "type": "null"
+          },
+          "request_timestamp": {
+            "type": "string",
+            "format": "datetime"
+          }
+        }
+      }
+    }
+  },
+  "responses": [],
+  "seen": 3,
+  "aborted": 3
+}

@@ -1,0 +1,43 @@
+{
+  "operation": "POST /e/api/eventview",
+  "kind": "rest",
+  "effect": "write",
+  "resourceType": "ping",
+  "host": "www.eventbrite.com",
+  "method": "POST",
+  "path": "/e/api/eventview",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "content-type": "text/plain",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "body": {
+      "kind": "json",
+      "shape": {
+        "type": "object",
+        "fields": {
+          "eventId": {
+            "type": "string",
+            "format": "numeric"
+          },
+          "path": {
+            "type": "string"
+          },
+          "host": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "responses": [],
+  "seen": 1,
+  "aborted": 1
+}

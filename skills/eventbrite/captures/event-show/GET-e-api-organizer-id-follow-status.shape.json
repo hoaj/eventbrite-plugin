@@ -1,0 +1,64 @@
+{
+  "operation": "GET /e/api/organizer/:id/follow-status",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.eventbrite.com",
+  "method": "GET",
+  "path": "/e/api/organizer/:id/follow-status",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-eb-web-client-release": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "apigw-requestid": null,
+        "cache-control": null,
+        "content-length": null,
+        "content-type": "application/json",
+        "date": null,
+        "etag": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-eb-origin-id": null,
+        "x-eb-web-build": null,
+        "x-eb-web-digest": null,
+        "x-eb-web-release": null
+      },
+      "setCookies": [
+        "session"
+      ],
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "followedByYou": {
+              "type": "boolean"
+            },
+            "numFollowers": {
+              "type": "number"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

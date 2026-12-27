@@ -1,0 +1,3125 @@
+{
+  "operation": "GET /e/:id",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "www.eventbrite.com",
+  "method": "GET",
+  "path": "/e/:id",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/html",
+      "headers": {
+        "age": null,
+        "apigw-requestid": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-length": null,
+        "content-type": "text/html",
+        "date": null,
+        "etag": null,
+        "server": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-canonical-url": null,
+        "x-eb-origin-id": null,
+        "x-eb-web-build": null,
+        "x-eb-web-digest": null,
+        "x-eb-web-release": null,
+        "x-powered-by": null,
+        "x-upstream-source": null
+      },
+      "setCookies": [
+        "stableId"
+      ],
+      "body": {
+        "kind": "html",
+        "outline": [
+          {
+            "tag": "script",
+            "attrs": [
+              "data-next-head",
+              "type"
+            ],
+            "type": "application/ld+json",
+            "json": {
+              "type": "record",
+              "values": {
+                "type": "union",
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "record",
+                    "values": {
+                      "type": "union",
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        {
+                          "type": "record",
+                          "values": {
+                            "type": "string"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "record",
+                      "values": {
+                        "type": "union",
+                        "anyOf": [
+                          {
+                            "type": "string"
+                          },
+                          {
+                            "type": "record",
+                            "values": {
+                              "type": "string"
+                            }
+                          },
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            "many": true
+          },
+          {
+            "tag": "div",
+            "id": "__next",
+            "children": [
+              {
+                "tag": "div",
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": [
+                      "data-testid"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "children": [
+                          {
+                            "tag": "div",
+                            "children": [
+                              {
+                                "tag": "header",
+                                "attrs": [
+                                  "data-header-theme",
+                                  "data-testid"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "nav",
+                                    "attrs": [
+                                      "aria-label",
+                                      "data-testid"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "id": ":id",
+                                            "attrs": [
+                                              "data-testid",
+                                              "tabindex"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": [
+                                                  "aria-label",
+                                                  "data-heap-id",
+                                                  "href",
+                                                  "tabindex"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "i",
+                                                    "attrs": [
+                                                      "data-testid",
+                                                      "title"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "svg",
+                                                        "id": ":id",
+                                                        "attrs": [
+                                                          "data-testid",
+                                                          "space",
+                                                          "viewbox",
+                                                          "x",
+                                                          "y"
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "span",
+                                                        "text": true
+                                                      }
+                                                    ]
+                                                  }
+                                                ],
+                                                "many": true
+                                              },
+                                              {
+                                                "tag": "nav",
+                                                "attrs": [
+                                                  "aria-label",
+                                                  "data-testid"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": [
+                                                      "data-search-theme",
+                                                      "data-testid"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": [
+                                                              "data-heap-id",
+                                                              "data-testid"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "attrs": [
+                                                                  "data-search-size",
+                                                                  "data-search-theme",
+                                                                  "data-testid"
+                                                                ],
+                                                                "many": true,
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "form",
+                                                                    "attrs": [
+                                                                      "data-search-theme"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "div",
+                                                                            "attrs": [
+                                                                              "data-automation",
+                                                                              "data-spec",
+                                                                              "data-testid"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "div",
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "div",
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "tag": "span",
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "tag": "i",
+                                                                                            "attrs": [
+                                                                                              "aria-hidden",
+                                                                                              "data-testid"
+                                                                                            ],
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "tag": "svg",
+                                                                                                "id": ":id",
+                                                                                                "attrs": [
+                                                                                                  "space",
+                                                                                                  "viewbox",
+                                                                                                  "x",
+                                                                                                  "y"
+                                                                                                ]
+                                                                                              }
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      },
+                                                                                      {
+                                                                                        "tag": "div",
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "tag": "div",
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "tag": "label",
+                                                                                                "id": ":id",
+                                                                                                "attrs": [
+                                                                                                  "data-testid",
+                                                                                                  "for",
+                                                                                                  "intl"
+                                                                                                ],
+                                                                                                "children": [
+                                                                                                  {
+                                                                                                    "tag": "span",
+                                                                                                    "text": true
+                                                                                                  }
+                                                                                                ]
+                                                                                              }
+                                                                                            ]
+                                                                                          },
+                                                                                          {
+                                                                                            "tag": "input",
+                                                                                            "id": ":id",
+                                                                                            "attrs": [
+                                                                                              "autocomplete",
+                                                                                              "data-spec",
+                                                                                              "enterkeyhint",
+                                                                                              "name",
+                                                                                              "placeholder",
+                                                                                              "role",
+                                                                                              "type",
+                                                                                              "value"
+                                                                                            ],
+                                                                                            "type": "search"
+                                                                                          }
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          },
+                                                                          {
+                                                                            "tag": "span",
+                                                                            "attrs": [
+                                                                              "aria-hidden"
+                                                                            ],
+                                                                            "text": true
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "attrs": [
+                                                                      "data-search-size",
+                                                                      "data-search-theme"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "button",
+                                                                        "attrs": [
+                                                                          "type"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "span",
+                                                                            "attrs": [
+                                                                              "aria-label",
+                                                                              "role"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "svg",
+                                                                                "attrs": [
+                                                                                  "aria-hidden",
+                                                                                  "height",
+                                                                                  "viewbox",
+                                                                                  "width",
+                                                                                  "xmlns"
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      },
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": [
+                                                                          "data-search-theme"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "div",
+                                                                            "attrs": [
+                                                                              "data-location-surface",
+                                                                              "data-testid"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "div",
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "div",
+                                                                                    "attrs": [
+                                                                                      "data-testid"
+                                                                                    ],
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "tag": "div",
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "tag": "div",
+                                                                                            "attrs": [
+                                                                                              "data-automation",
+                                                                                              "data-spec",
+                                                                                              "data-testid"
+                                                                                            ],
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "tag": "div",
+                                                                                                "children": [
+                                                                                                  {
+                                                                                                    "tag": "div",
+                                                                                                    "children": [
+                                                                                                      {
+                                                                                                        "tag": "label",
+                                                                                                        "attrs": [
+                                                                                                          "for"
+                                                                                                        ],
+                                                                                                        "children": [
+                                                                                                          {
+                                                                                                            "tag": "i",
+                                                                                                            "attrs": [
+                                                                                                              "aria-hidden",
+                                                                                                              "data-testid"
+                                                                                                            ],
+                                                                                                            "children": [
+                                                                                                              {
+                                                                                                                "tag": "svg",
+                                                                                                                "id": ":id",
+                                                                                                                "attrs": [
+                                                                                                                  "space",
+                                                                                                                  "viewbox",
+                                                                                                                  "x",
+                                                                                                                  "y"
+                                                                                                                ]
+                                                                                                              }
+                                                                                                            ]
+                                                                                                          }
+                                                                                                        ]
+                                                                                                      },
+                                                                                                      {
+                                                                                                        "tag": "div",
+                                                                                                        "attrs": [
+                                                                                                          "data-val"
+                                                                                                        ],
+                                                                                                        "children": [
+                                                                                                          {
+                                                                                                            "tag": "div",
+                                                                                                            "children": [
+                                                                                                              {
+                                                                                                                "tag": "label",
+                                                                                                                "id": ":id",
+                                                                                                                "attrs": [
+                                                                                                                  "data-testid",
+                                                                                                                  "for",
+                                                                                                                  "intl"
+                                                                                                                ],
+                                                                                                                "children": [
+                                                                                                                  {
+                                                                                                                    "tag": "span",
+                                                                                                                    "text": true
+                                                                                                                  }
+                                                                                                                ]
+                                                                                                              }
+                                                                                                            ]
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "tag": "input",
+                                                                                                            "id": "location-autocomplete",
+                                                                                                            "attrs": [
+                                                                                                              "aria-autocomplete",
+                                                                                                              "aria-expanded",
+                                                                                                              "aria-owns",
+                                                                                                              "autocomplete",
+                                                                                                              "data-spec",
+                                                                                                              "role",
+                                                                                                              "tabindex",
+                                                                                                              "type",
+                                                                                                              "value"
+                                                                                                            ],
+                                                                                                            "type": "text"
+                                                                                                          }
+                                                                                                        ]
+                                                                                                      }
+                                                                                                    ]
+                                                                                                  }
+                                                                                                ]
+                                                                                              }
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "hr",
+                                                                    "attrs": [
+                                                                      "aria-hidden",
+                                                                      "data-testid"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "button",
+                                                                    "attrs": [
+                                                                      "type"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "span",
+                                                                        "attrs": [
+                                                                          "aria-label",
+                                                                          "role"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "svg",
+                                                                            "attrs": [
+                                                                              "aria-hidden",
+                                                                              "height",
+                                                                              "viewbox",
+                                                                              "width",
+                                                                              "xmlns"
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ],
+                                                            "many": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "children": [
+                                                  {
+                                                    "tag": "button",
+                                                    "attrs": [
+                                                      "aria-disabled",
+                                                      "aria-label",
+                                                      "data-testid",
+                                                      "type"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "i",
+                                                        "attrs": [
+                                                          "aria-hidden"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "svg",
+                                                            "attrs": [
+                                                              "fill",
+                                                              "height",
+                                                              "viewbox",
+                                                              "width",
+                                                              "xmlns"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "ul",
+                                                "many": true,
+                                                "children": [
+                                                  {
+                                                    "tag": "li",
+                                                    "attrs": [
+                                                      "data-heap-id",
+                                                      "tabindex"
+                                                    ],
+                                                    "many": true,
+                                                    "children": [
+                                                      {
+                                                        "tag": "a",
+                                                        "attrs": [
+                                                          "aria-label",
+                                                          "data-heap-id",
+                                                          "data-testid",
+                                                          "href",
+                                                          "rel"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "span",
+                                                            "attrs": [
+                                                              "aria-label",
+                                                              "data-testid"
+                                                            ],
+                                                            "text": true,
+                                                            "many": true,
+                                                            "children": [
+                                                              {
+                                                                "tag": "i",
+                                                                "attrs": [
+                                                                  "aria-hidden"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "i",
+                                                                    "attrs": [
+                                                                      "aria-hidden"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "svg",
+                                                                        "attrs": [
+                                                                          "fill",
+                                                                          "height",
+                                                                          "viewbox",
+                                                                          "width",
+                                                                          "xmlns"
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "i",
+                                                        "attrs": [
+                                                          "aria-hidden"
+                                                        ],
+                                                        "many": true,
+                                                        "children": [
+                                                          {
+                                                            "tag": "svg",
+                                                            "attrs": [
+                                                              "fill",
+                                                              "height",
+                                                              "viewbox",
+                                                              "width",
+                                                              "xmlns"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "ul",
+                                                        "attrs": [
+                                                          "aria-label",
+                                                          "data-globalnav-dropdown",
+                                                          "data-testid",
+                                                          "tabindex"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "li",
+                                                            "attrs": [
+                                                              "data-globalnav-mobile-divider-top",
+                                                              "data-testid",
+                                                              "tabindex"
+                                                            ],
+                                                            "many": true,
+                                                            "children": [
+                                                              {
+                                                                "tag": "a",
+                                                                "attrs": [
+                                                                  "aria-label",
+                                                                  "data-heap-id",
+                                                                  "data-testid",
+                                                                  "href"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "span",
+                                                                    "attrs": [
+                                                                      "aria-label",
+                                                                      "data-testid"
+                                                                    ],
+                                                                    "text": true,
+                                                                    "many": true,
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "i",
+                                                                        "attrs": [
+                                                                          "aria-hidden"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "i",
+                                                                            "attrs": [
+                                                                              "aria-hidden"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "svg",
+                                                                                "attrs": [
+                                                                                  "fill",
+                                                                                  "height",
+                                                                                  "viewbox",
+                                                                                  "width",
+                                                                                  "xmlns"
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              },
+                                                              {
+                                                                "tag": "span",
+                                                                "attrs": [
+                                                                  "data-globalnav-nested-trigger",
+                                                                  "data-heap-id",
+                                                                  "tabindex"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "span",
+                                                                    "text": true,
+                                                                    "many": true,
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "i",
+                                                                        "attrs": [
+                                                                          "aria-hidden",
+                                                                          "data-testid"
+                                                                        ],
+                                                                        "many": true,
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "i",
+                                                                            "attrs": [
+                                                                              "aria-hidden"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "svg",
+                                                                                "attrs": [
+                                                                                  "fill",
+                                                                                  "height",
+                                                                                  "viewbox",
+                                                                                  "width",
+                                                                                  "xmlns"
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          },
+                                                                          {
+                                                                            "tag": "svg",
+                                                                            "id": ":id",
+                                                                            "attrs": [
+                                                                              "space",
+                                                                              "viewbox",
+                                                                              "x",
+                                                                              "y"
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              },
+                                                              {
+                                                                "tag": "ul",
+                                                                "attrs": [
+                                                                  "aria-label",
+                                                                  "tabindex"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "li",
+                                                                    "attrs": [
+                                                                      "data-globalnav-secondary-row",
+                                                                      "data-globalnav-text",
+                                                                      "data-nest-depth",
+                                                                      "tabindex"
+                                                                    ],
+                                                                    "many": true,
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "span",
+                                                                        "attrs": [
+                                                                          "data-heap-id",
+                                                                          "tabindex"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "span",
+                                                                            "text": true,
+                                                                            "many": true,
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "span",
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "i",
+                                                                                    "attrs": [
+                                                                                      "aria-hidden",
+                                                                                      "data-testid"
+                                                                                    ],
+                                                                                    "many": true,
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "tag": "svg",
+                                                                                        "id": ":id",
+                                                                                        "attrs": [
+                                                                                          "space",
+                                                                                          "viewbox",
+                                                                                          "x",
+                                                                                          "y"
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      },
+                                                                      {
+                                                                        "tag": "ul",
+                                                                        "attrs": [
+                                                                          "tabindex"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "li",
+                                                                            "many": true,
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "button",
+                                                                                "attrs": [
+                                                                                  "tabindex",
+                                                                                  "type"
+                                                                                ],
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "svg",
+                                                                                    "id": ":id",
+                                                                                    "attrs": [
+                                                                                      "space",
+                                                                                      "viewbox",
+                                                                                      "x",
+                                                                                      "y"
+                                                                                    ]
+                                                                                  },
+                                                                                  {
+                                                                                    "tag": "span",
+                                                                                    "text": true
+                                                                                  }
+                                                                                ]
+                                                                              },
+                                                                              {
+                                                                                "tag": "a",
+                                                                                "attrs": [
+                                                                                  "aria-label",
+                                                                                  "data-heap-id",
+                                                                                  "data-testid",
+                                                                                  "href"
+                                                                                ],
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "span",
+                                                                                    "attrs": [
+                                                                                      "aria-label"
+                                                                                    ],
+                                                                                    "text": true
+                                                                                  }
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      },
+                                                                      {
+                                                                        "tag": "a",
+                                                                        "attrs": [
+                                                                          "aria-label",
+                                                                          "data-heap-id",
+                                                                          "data-testid",
+                                                                          "href"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "span",
+                                                                            "attrs": [
+                                                                              "aria-label"
+                                                                            ],
+                                                                            "text": true
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": [
+                                                          "data-globalnav-dropdown-trigger",
+                                                          "data-heap-id",
+                                                          "tabindex"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "children": [
+                                                              {
+                                                                "tag": "span",
+                                                                "text": true,
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "i",
+                                                                    "attrs": [
+                                                                      "aria-hidden",
+                                                                      "data-testid"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "svg",
+                                                                        "id": ":id",
+                                                                        "attrs": [
+                                                                          "space",
+                                                                          "viewbox",
+                                                                          "x",
+                                                                          "y"
+                                                                        ]
+                                                                      }
+                                                                    ],
+                                                                    "many": true
+                                                                  }
+                                                                ],
+                                                                "many": true
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "ul",
+                                                            "attrs": [
+                                                              "aria-label",
+                                                              "data-globalnav-dropdown",
+                                                              "data-testid",
+                                                              "tabindex"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "li",
+                                                                "attrs": [
+                                                                  "data-testid"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "a",
+                                                                    "attrs": [
+                                                                      "aria-label",
+                                                                      "data-heap-id",
+                                                                      "data-testid",
+                                                                      "href"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "span",
+                                                                        "attrs": [
+                                                                          "aria-label"
+                                                                        ],
+                                                                        "text": true
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ],
+                                                                "many": true
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ],
+                                            "many": true
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "id": "listing-body",
+                    "attrs": [
+                      "data-testid"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": [
+                              "data-testid"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "many": true,
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": [
+                                      "aria-labelledby",
+                                      "data-testid",
+                                      "role",
+                                      "tabindex"
+                                    ],
+                                    "many": true,
+                                    "children": [
+                                      {
+                                        "tag": "ul",
+                                        "children": [
+                                          {
+                                            "tag": "li",
+                                            "many": true,
+                                            "children": [
+                                              {
+                                                "tag": "button",
+                                                "attrs": [
+                                                  "data-heap-id"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "i",
+                                                    "attrs": [
+                                                      "aria-hidden",
+                                                      "data-testid"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "svg",
+                                                        "attrs": [
+                                                          "viewbox"
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "text": true
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "a",
+                                                "attrs": [
+                                                  "href"
+                                                ],
+                                                "text": true
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": [
+                                          "data-testid"
+                                        ],
+                                        "many": true,
+                                        "children": [
+                                          {
+                                            "tag": "ul",
+                                            "children": [
+                                              {
+                                                "tag": "li",
+                                                "attrs": [
+                                                  "data-testid"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "button",
+                                                    "attrs": [
+                                                      "aria-current"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "text": true
+                                                      }
+                                                    ]
+                                                  }
+                                                ],
+                                                "many": true
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": [
+                                              "data-testid"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": [
+                                                  "aria-hidden",
+                                                  "data-testid"
+                                                ],
+                                                "many": true,
+                                                "children": [
+                                                  {
+                                                    "tag": "picture",
+                                                    "attrs": [
+                                                      "data-testid"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": [
+                                                      "aria-label",
+                                                      "role"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": [
+                                                          "data-testid"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "many": true
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "button",
+                                                            "id": ":id",
+                                                            "attrs": [
+                                                              "aria-disabled",
+                                                              "data-testid",
+                                                              "role",
+                                                              "type"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "text": true
+                                                              },
+                                                              {
+                                                                "tag": "i",
+                                                                "attrs": [
+                                                                  "aria-hidden"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "svg",
+                                                                    "attrs": [
+                                                                      "fill",
+                                                                      "height",
+                                                                      "viewbox",
+                                                                      "width",
+                                                                      "xmlns"
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ],
+                                                        "many": true
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": [
+                                                      "data-spec",
+                                                      "tabindex"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": [
+                                                          "data-testid"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "button",
+                                                            "classes": [
+                                                              "undefined"
+                                                            ],
+                                                            "attrs": [
+                                                              "type"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "i",
+                                                                "attrs": [
+                                                                  "data-testid",
+                                                                  "title"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "svg",
+                                                                    "id": ":id",
+                                                                    "attrs": [
+                                                                      "space",
+                                                                      "viewbox",
+                                                                      "x",
+                                                                      "y"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "span",
+                                                                    "text": true
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": [
+                                                  "data-spec",
+                                                  "tabindex"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "button",
+                                                    "attrs": [
+                                                      "aria-disabled",
+                                                      "aria-label",
+                                                      "aria-pressed",
+                                                      "disabled",
+                                                      "type"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "i",
+                                                        "attrs": [
+                                                          "aria-hidden"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "svg",
+                                                            "attrs": [
+                                                              "fill",
+                                                              "height",
+                                                              "viewbox",
+                                                              "width",
+                                                              "xmlns"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "h2",
+                                        "id": "_R_8t2dm_",
+                                        "text": true
+                                      },
+                                      {
+                                        "tag": "h3",
+                                        "text": true
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "main",
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": [
+                                          "data-testid"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "h1",
+                                            "attrs": [
+                                              "data-testid"
+                                            ],
+                                            "text": true
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "id": ":id",
+                                            "attrs": [
+                                              "data-heap-id",
+                                              "data-testid",
+                                              "role",
+                                              "tabindex"
+                                            ],
+                                            "text": true,
+                                            "many": true,
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": [
+                                                  "data-testid"
+                                                ],
+                                                "text": true,
+                                                "many": true,
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": [
+                                                      "data-state"
+                                                    ],
+                                                    "text": true,
+                                                    "many": true,
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "id": ":id",
+                                                        "attrs": [
+                                                          "data-state",
+                                                          "hidden"
+                                                        ],
+                                                        "many": true,
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "id": ":id",
+                                                            "attrs": [
+                                                              "data-testid",
+                                                              "role",
+                                                              "tabindex"
+                                                            ],
+                                                            "many": true,
+                                                            "children": [
+                                                              {
+                                                                "tag": "span",
+                                                                "text": true
+                                                              },
+                                                              {
+                                                                "tag": "a",
+                                                                "attrs": [
+                                                                  "href"
+                                                                ],
+                                                                "text": true
+                                                              },
+                                                              {
+                                                                "tag": "div",
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "span",
+                                                                    "attrs": [
+                                                                      "data-testid"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "h3",
+                                                                        "text": true
+                                                                      },
+                                                                      {
+                                                                        "tag": "ul",
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "li",
+                                                                            "text": true,
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "i",
+                                                                                "attrs": [
+                                                                                  "aria-hidden"
+                                                                                ],
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "svg",
+                                                                                    "attrs": [
+                                                                                      "fill",
+                                                                                      "height",
+                                                                                      "viewbox",
+                                                                                      "width",
+                                                                                      "xmlns"
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              },
+                                                                              {
+                                                                                "tag": "span",
+                                                                                "text": true
+                                                                              }
+                                                                            ],
+                                                                            "many": true
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "i",
+                                                                    "attrs": [
+                                                                      "aria-hidden"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "svg",
+                                                                        "attrs": [
+                                                                          "fill",
+                                                                          "height",
+                                                                          "viewbox",
+                                                                          "width",
+                                                                          "xmlns"
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "p",
+                                                                    "text": true
+                                                                  },
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "classes": [
+                                                                      "undefined"
+                                                                    ],
+                                                                    "text": true
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "h2",
+                                                            "text": true
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "button",
+                                                        "attrs": [
+                                                          "aria-disabled",
+                                                          "aria-expanded",
+                                                          "data-state",
+                                                          "disabled",
+                                                          "type"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "text": true,
+                                                            "children": [
+                                                              {
+                                                                "tag": "i",
+                                                                "attrs": [
+                                                                  "aria-hidden"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "svg",
+                                                                    "attrs": [
+                                                                      "fill",
+                                                                      "height",
+                                                                      "viewbox",
+                                                                      "width",
+                                                                      "xmlns"
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "classes": [
+                                                              "Divider_primary__yrqkw",
+                                                              "Divider_root__yrqkw"
+                                                            ],
+                                                            "attrs": [
+                                                              "data-orientation",
+                                                              "role"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "p",
+                                                        "text": true,
+                                                        "many": true,
+                                                        "children": [
+                                                          {
+                                                            "tag": "strong",
+                                                            "text": true
+                                                          },
+                                                          {
+                                                            "tag": "br"
+                                                          },
+                                                          {
+                                                            "tag": "time",
+                                                            "attrs": [
+                                                              "datetime"
+                                                            ],
+                                                            "text": true
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "h2",
+                                                        "text": true
+                                                      },
+                                                      {
+                                                        "tag": "h3",
+                                                        "text": true
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": [
+                                                      "data-testid",
+                                                      "href"
+                                                    ],
+                                                    "text": true,
+                                                    "children": [
+                                                      {
+                                                        "tag": "svg",
+                                                        "attrs": [
+                                                          "aria-label",
+                                                          "fill",
+                                                          "height",
+                                                          "role",
+                                                          "viewbox",
+                                                          "width",
+                                                          "xmlns"
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": [
+                                                          "aria-hidden"
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "svg",
+                                                    "attrs": [
+                                                      "aria-label",
+                                                      "fill",
+                                                      "height",
+                                                      "role",
+                                                      "viewbox",
+                                                      "width",
+                                                      "xmlns"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "time",
+                                                    "attrs": [
+                                                      "datetime"
+                                                    ],
+                                                    "text": true
+                                                  },
+                                                  {
+                                                    "tag": "dialog",
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "children": [
+                                                              {
+                                                                "tag": "button",
+                                                                "attrs": [
+                                                                  "aria-label"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "i",
+                                                                    "attrs": [
+                                                                      "aria-hidden"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "svg",
+                                                                        "attrs": [
+                                                                          "fill",
+                                                                          "height",
+                                                                          "viewbox",
+                                                                          "width",
+                                                                          "xmlns"
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              },
+                                                              {
+                                                                "tag": "div",
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "p",
+                                                                    "text": true,
+                                                                    "many": true
+                                                                  },
+                                                                  {
+                                                                    "tag": "ul",
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "li",
+                                                                        "text": true,
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "i",
+                                                                            "attrs": [
+                                                                              "aria-hidden"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "svg",
+                                                                                "attrs": [
+                                                                                  "fill",
+                                                                                  "height",
+                                                                                  "viewbox",
+                                                                                  "width",
+                                                                                  "xmlns"
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          },
+                                                                          {
+                                                                            "tag": "span",
+                                                                            "text": true
+                                                                          }
+                                                                        ],
+                                                                        "many": true
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ],
+                                                                "many": true
+                                                              }
+                                                            ],
+                                                            "many": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "h3",
+                                                    "text": true
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "a",
+                                                "id": ":id",
+                                                "attrs": [
+                                                  "data-heap-id",
+                                                  "href",
+                                                  "rel",
+                                                  "target"
+                                                ],
+                                                "text": true
+                                              },
+                                              {
+                                                "tag": "button",
+                                                "attrs": [
+                                                  "aria-disabled",
+                                                  "type"
+                                                ],
+                                                "text": true
+                                              },
+                                              {
+                                                "tag": "svg",
+                                                "attrs": [
+                                                  "fill",
+                                                  "height",
+                                                  "viewbox",
+                                                  "width",
+                                                  "xmlns"
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "button",
+                                            "attrs": [
+                                              "aria-label",
+                                              "data-heap-id",
+                                              "type"
+                                            ],
+                                            "text": true
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "id": "location",
+                                            "children": [
+                                              {
+                                                "tag": "h3",
+                                                "text": true
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "children": [
+                                                      {
+                                                        "tag": "address",
+                                                        "children": [
+                                                          {
+                                                            "tag": "h3",
+                                                            "text": true
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "children": [
+                                                              {
+                                                                "tag": "p",
+                                                                "text": true,
+                                                                "many": true
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "children": [
+                                                              {
+                                                                "tag": "h4",
+                                                                "text": true
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "ul",
+                                                            "children": [
+                                                              {
+                                                                "tag": "li",
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "a",
+                                                                    "attrs": [
+                                                                      "aria-label",
+                                                                      "data-heap-id",
+                                                                      "href",
+                                                                      "rel",
+                                                                      "target"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "i",
+                                                                        "attrs": [
+                                                                          "aria-hidden"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "svg",
+                                                                            "attrs": [
+                                                                              "fill",
+                                                                              "height",
+                                                                              "viewbox",
+                                                                              "width",
+                                                                              "xmlns"
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      },
+                                                                      {
+                                                                        "tag": "span",
+                                                                        "text": true
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ],
+                                                                "many": true
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "img",
+                                                            "attrs": [
+                                                              "alt",
+                                                              "data-nimg",
+                                                              "decoding",
+                                                              "height",
+                                                              "loading",
+                                                              "src",
+                                                              "srcset",
+                                                              "width"
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "button",
+                                                            "attrs": [
+                                                              "aria-disabled",
+                                                              "aria-label",
+                                                              "data-heap-id",
+                                                              "type"
+                                                            ],
+                                                            "text": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ],
+                                                    "many": true
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "Divider_primary__yrqkw",
+                                                      "Divider_root__yrqkw"
+                                                    ],
+                                                    "attrs": [
+                                                      "data-orientation",
+                                                      "role"
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "id": "organizer-card",
+                                            "attrs": [
+                                              "data-testid"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "text": true,
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": [
+                                                      "data-testid"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": [
+                                                              "data-testid"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "span"
+                                                              },
+                                                              {
+                                                                "tag": "div",
+                                                                "attrs": [
+                                                                  "aria-busy",
+                                                                  "data-testid"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div"
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "a",
+                                                            "attrs": [
+                                                              "href",
+                                                              "rel",
+                                                              "target"
+                                                            ],
+                                                            "text": true
+                                                          }
+                                                        ],
+                                                        "many": true
+                                                      },
+                                                      {
+                                                        "tag": "button",
+                                                        "attrs": [
+                                                          "aria-disabled",
+                                                          "data-testid",
+                                                          "disabled",
+                                                          "type"
+                                                        ],
+                                                        "text": true,
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "text": true
+                                                          }
+                                                        ],
+                                                        "many": true
+                                                      }
+                                                    ],
+                                                    "many": true
+                                                  }
+                                                ],
+                                                "many": true
+                                              }
+                                            ]
+                                          }
+                                        ],
+                                        "many": true
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "id": "more-organizer-events",
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": [
+                                          "data-testid"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "h2",
+                                            "text": true
+                                          },
+                                          {
+                                            "tag": "h3",
+                                            "text": true
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "id": "related-events",
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "undefined"
+                                        ],
+                                        "attrs": [
+                                          "data-testid"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "h2",
+                                            "text": true
+                                          },
+                                          {
+                                            "tag": "h3",
+                                            "text": true
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ],
+                        "many": true
+                      },
+                      {
+                        "tag": "footer",
+                        "attrs": [
+                          "data-testid"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div",
+                            "children": [
+                              {
+                                "tag": "nav",
+                                "attrs": [
+                                  "aria-label"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "tag": "h3",
+                                        "id": "use-eventbrite",
+                                        "text": true
+                                      },
+                                      {
+                                        "tag": "ul",
+                                        "attrs": [
+                                          "aria-labelledby"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "li",
+                                            "many": true,
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": [
+                                                  "href"
+                                                ],
+                                                "text": true
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "h3",
+                                        "id": "plan-events",
+                                        "text": true
+                                      },
+                                      {
+                                        "tag": "h3",
+                                        "id": "find-events",
+                                        "text": true
+                                      },
+                                      {
+                                        "tag": "h3",
+                                        "id": "connect-with-us",
+                                        "text": true
+                                      }
+                                    ],
+                                    "many": true
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": [
+                                      "aria-label",
+                                      "href"
+                                    ],
+                                    "text": true,
+                                    "children": [
+                                      {
+                                        "tag": "svg",
+                                        "attrs": [
+                                          "data-testid",
+                                          "fill",
+                                          "viewbox",
+                                          "xmlns"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "span",
+                                        "text": true
+                                      }
+                                    ],
+                                    "many": true
+                                  },
+                                  {
+                                    "tag": "span",
+                                    "attrs": [
+                                      "aria-hidden"
+                                    ],
+                                    "many": true
+                                  },
+                                  {
+                                    "tag": "p",
+                                    "text": true
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "script",
+            "id": "__NEXT_DATA__",
+            "attrs": [
+              "type"
+            ],
+            "type": "application/json",
+            "json": {
+              "type": "object",
+              "fields": {
+                "props": {
+                  "type": "object",
+                  "fields": {
+                    "pageProps": {
+                      "type": "object",
+                      "fields": {
+                        "context": {
+                          "type": "object",
+                          "fields": {
+                            "basicInfo": {
+                              "type": "object",
+                              "fields": {
+                                "id": {
+                                  "type": "string",
+                                  "format": "numeric"
+                                },
+                                "name": {
+                                  "type": "string"
+                                },
+                                "summary": {
+                                  "type": "string"
+                                },
+                                "startDate": {
+                                  "type": "object",
+                                  "fields": {
+                                    "timezone": {
+                                      "type": "string"
+                                    },
+                                    "local": {
+                                      "type": "string",
+                                      "format": "datetime"
+                                    },
+                                    "utc": {
+                                      "type": "string",
+                                      "format": "datetime"
+                                    }
+                                  }
+                                },
+                                "endDate": {
+                                  "type": "object",
+                                  "fields": {
+                                    "timezone": {
+                                      "type": "string"
+                                    },
+                                    "local": {
+                                      "type": "string",
+                                      "format": "datetime"
+                                    },
+                                    "utc": {
+                                      "type": "string",
+                                      "format": "datetime"
+                                    }
+                                  }
+                                },
+                                "organizationId": {
+                                  "type": "string",
+                                  "format": "numeric"
+                                },
+                                "isProtected": {
+                                  "type": "boolean"
+                                },
+                                "isListed": {
+                                  "type": "boolean"
+                                },
+                                "isFree": {
+                                  "type": "boolean"
+                                },
+                                "locale": {
+                                  "type": "string"
+                                },
+                                "currency": {
+                                  "type": "string"
+                                },
+                                "isParentEvent": {
+                                  "type": "boolean"
+                                },
+                                "ticketsBy": {
+                                  "type": "string"
+                                },
+                                "url": {
+                                  "type": "string"
+                                },
+                                "status": {
+                                  "type": "string"
+                                },
+                                "organizer": {
+                                  "type": "object",
+                                  "fields": {
+                                    "id": {
+                                      "type": "string",
+                                      "format": "numeric"
+                                    },
+                                    "image": {
+                                      "type": "string"
+                                    },
+                                    "name": {
+                                      "type": "string"
+                                    },
+                                    "description": {
+                                      "type": "null"
+                                    },
+                                    "url": {
+                                      "type": "string"
+                                    },
+                                    "verified": {
+                                      "type": "boolean"
+                                    },
+                                    "verifiedBadgeType": {
+                                      "type": "string"
+                                    },
+                                    "superOrganizer": {
+                                      "type": "boolean"
+                                    },
+                                    "premiumOrganizer": {
+                                      "type": "boolean"
+                                    },
+                                    "ultimateOrganizer": {
+                                      "type": "boolean"
+                                    },
+                                    "numEvents": {
+                                      "type": "number"
+                                    },
+                                    "hostingSince": {
+                                      "type": "number"
+                                    },
+                                    "totalAttendees": {
+                                      "type": "number"
+                                    }
+                                  }
+                                },
+                                "hideStartDate": {
+                                  "type": "boolean"
+                                },
+                                "hideEndDate": {
+                                  "type": "boolean"
+                                },
+                                "formatId": {
+                                  "type": "string",
+                                  "format": "numeric"
+                                },
+                                "created": {
+                                  "type": "string",
+                                  "format": "datetime"
+                                },
+                                "isOnline": {
+                                  "type": "boolean"
+                                },
+                                "isSeries": {
+                                  "type": "boolean"
+                                },
+                                "seriesId": {
+                                  "type": "null"
+                                },
+                                "vertical": {
+                                  "type": "string"
+                                },
+                                "isShareable": {
+                                  "type": "boolean"
+                                },
+                                "venue": {
+                                  "type": "object",
+                                  "fields": {
+                                    "id": {
+                                      "type": "string",
+                                      "format": "numeric"
+                                    },
+                                    "name": {
+                                      "type": "string"
+                                    },
+                                    "address": {
+                                      "type": "object",
+                                      "fields": {
+                                        "localizedMultiLineAddressDisplay": {
+                                          "type": "array",
+                                          "items": {
+                                            "type": "string"
+                                          }
+                                        },
+                                        "latitude": {
+                                          "type": "string",
+                                          "format": "numeric"
+                                        },
+                                        "longitude": {
+                                          "type": "string",
+                                          "format": "numeric"
+                                        },
+                                        "region": {
+                                          "type": "string"
+                                        },
+                                        "city": {
+                                          "type": "string"
+                                        },
+                                        "country": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    }
+                                  }
+                                },
+                                "hasExternalTickets": {
+                                  "type": "boolean"
+                                },
+                                "externalTicketing": {
+                                  "type": "null"
+                                },
+                                "hasDonationTicketsAvailable": {
+                                  "type": "boolean"
+                                },
+                                "isTimedEntry": {
+                                  "type": "boolean"
+                                },
+                                "eventHasReservedSeating": {
+                                  "type": "boolean"
+                                },
+                                "eventDurationSeconds": {
+                                  "type": "number"
+                                }
+                              }
+                            },
+                            "gallery": {
+                              "type": "object",
+                              "fields": {
+                                "images": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "record",
+                                    "values": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "featuredVideo": {
+                                  "type": "null"
+                                },
+                                "nativeVideo": {
+                                  "type": "null"
+                                }
+                              }
+                            },
+                            "tags": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "fields": {
+                                  "link": {
+                                    "type": "string"
+                                  },
+                                  "text": {
+                                    "type": "object",
+                                    "fields": {
+                                      "text": {
+                                        "type": "string"
+                                      },
+                                      "isLocalized": {
+                                        "type": "boolean"
+                                      },
+                                      "placeholders": {
+                                        "type": "object",
+                                        "fields": {
+                                          "location_text": {
+                                            "type": "string"
+                                          },
+                                          "format_string": {
+                                            "type": "string"
+                                          },
+                                          "relevant_place_name": {
+                                            "type": "string"
+                                          },
+                                          "category_string": {
+                                            "type": "string"
+                                          }
+                                        },
+                                        "optional": [
+                                          "category_string",
+                                          "format_string",
+                                          "location_text",
+                                          "relevant_place_name"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "trackingAction": {
+                                    "type": "string"
+                                  },
+                                  "trackingCategory": {
+                                    "type": "string"
+                                  }
+                                }
+                              }
+                            },
+                            "performers": {
+                              "type": "object",
+                              "fields": {
+                                "headliners": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "fields": {
+                                      "name": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  }
+                                },
+                                "supporters": {
+                                  "type": "array"
+                                }
+                              }
+                            },
+                            "taxonomies": {
+                              "type": "object",
+                              "fields": {
+                                "category": {
+                                  "type": "string"
+                                },
+                                "subcategory": {
+                                  "type": "string"
+                                },
+                                "format": {
+                                  "type": "string"
+                                }
+                              }
+                            },
+                            "artistInfo": {
+                              "type": "object",
+                              "fields": {
+                                "artistType": {
+                                  "type": "string"
+                                },
+                                "artists": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "string",
+                                        "format": "numeric"
+                                      },
+                                      "name": {
+                                        "type": "string"
+                                      },
+                                      "tagline": {
+                                        "type": "string"
+                                      },
+                                      "imageUrl": {
+                                        "type": "string"
+                                      },
+                                      "fullSizeImageUrl": {
+                                        "type": "string"
+                                      },
+                                      "role": {
+                                        "type": "string"
+                                      },
+                                      "socialMedia": {
+                                        "type": "array",
+                                        "items": {
+                                          "type": "object",
+                                          "fields": {
+                                            "url": {
+                                              "type": "string"
+                                            },
+                                            "linkType": {
+                                              "type": "string"
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "bio": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "presenterInfo": {
+                              "type": "object",
+                              "fields": {
+                                "presenter": {
+                                  "type": "null"
+                                }
+                              }
+                            },
+                            "structuredContent": {
+                              "type": "object",
+                              "fields": {
+                                "modules": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "fields": {
+                                      "type": {
+                                        "type": "string"
+                                      },
+                                      "text": {
+                                        "type": "union",
+                                        "anyOf": [
+                                          {
+                                            "type": "string"
+                                          },
+                                          {
+                                            "type": "null"
+                                          }
+                                        ]
+                                      },
+                                      "alignment": {
+                                        "type": "union",
+                                        "anyOf": [
+                                          {
+                                            "type": "string"
+                                          },
+                                          {
+                                            "type": "null"
+                                          }
+                                        ]
+                                      },
+                                      "url": {
+                                        "type": "union",
+                                        "anyOf": [
+                                          {
+                                            "type": "null"
+                                          },
+                                          {
+                                            "type": "string"
+                                          }
+                                        ]
+                                      },
+                                      "alt": {
+                                        "type": "union",
+                                        "anyOf": [
+                                          {
+                                            "type": "null"
+                                          },
+                                          {
+                                            "type": "string"
+                                          }
+                                        ]
+                                      },
+                                      "caption": {
+                                        "type": "union",
+                                        "anyOf": [
+                                          {
+                                            "type": "null"
+                                          },
+                                          {
+                                            "type": "string"
+                                          }
+                                        ]
+                                      },
+                                      "imageId": {
+                                        "type": "union",
+                                        "anyOf": [
+                                          {
+                                            "type": "null"
+                                          },
+                                          {
+                                            "type": "string",
+                                            "format": "numeric"
+                                          }
+                                        ]
+                                      },
+                                      "originalUrl": {
+                                        "type": "union",
+                                        "anyOf": [
+                                          {
+                                            "type": "null"
+                                          },
+                                          {
+                                            "type": "string"
+                                          }
+                                        ]
+                                      },
+                                      "width": {
+                                        "type": "union",
+                                        "anyOf": [
+                                          {
+                                            "type": "null"
+                                          },
+                                          {
+                                            "type": "number"
+                                          }
+                                        ]
+                                      },
+                                      "height": {
+                                        "type": "union",
+                                        "anyOf": [
+                                          {
+                                            "type": "null"
+                                          },
+                                          {
+                                            "type": "number"
+                                          }
+                                        ]
+                                      },
+                                      "embedUrl": {
+                                        "type": "union",
+                                        "anyOf": [
+                                          {
+                                            "type": "null"
+                                          },
+                                          {
+                                            "type": "string"
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  }
+                                },
+                                "widgets": {
+                                  "type": "object",
+                                  "fields": {
+                                    "faqs": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "fields": {
+                                          "question": {
+                                            "type": "string"
+                                          },
+                                          "answer": {
+                                            "type": "string"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "nativeVideo": {
+                                      "type": "null"
+                                    },
+                                    "parking": {
+                                      "type": "null"
+                                    },
+                                    "agenda": {
+                                      "type": "object",
+                                      "fields": {
+                                        "tabs": {
+                                          "type": "array",
+                                          "items": {
+                                            "type": "object",
+                                            "fields": {
+                                              "name": {
+                                                "type": "string"
+                                              },
+                                              "slots": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "object",
+                                                  "fields": {
+                                                    "title": {
+                                                      "type": "string"
+                                                    },
+                                                    "startTime": {
+                                                      "type": "string"
+                                                    },
+                                                    "endTime": {
+                                                      "type": "string"
+                                                    },
+                                                    "description": {
+                                                      "type": "string"
+                                                    },
+                                                    "hosts": {
+                                                      "type": "array"
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "lineup": {
+                                      "type": "object",
+                                      "fields": {
+                                        "type": {
+                                          "type": "string"
+                                        },
+                                        "artists": {
+                                          "type": "array",
+                                          "items": {
+                                            "type": "object",
+                                            "fields": {
+                                              "artistId": {
+                                                "type": "string",
+                                                "format": "numeric"
+                                              },
+                                              "tagline": {
+                                                "type": "string"
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "collections": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "fields": {
+                                  "id": {
+                                    "type": "string",
+                                    "format": "numeric"
+                                  },
+                                  "name": {
+                                    "type": "string"
+                                  },
+                                  "summary": {
+                                    "type": "string"
+                                  },
+                                  "collectionUrl": {
+                                    "type": "string"
+                                  },
+                                  "imageUrl": {
+                                    "type": "null"
+                                  },
+                                  "upcomingEventsCount": {
+                                    "type": "null"
+                                  }
+                                }
+                              }
+                            },
+                            "salesStatus": {
+                              "type": "object",
+                              "fields": {
+                                "salesStatus": {
+                                  "type": "string"
+                                },
+                                "startSalesDate": {
+                                  "type": "object",
+                                  "fields": {
+                                    "timezone": {
+                                      "type": "string"
+                                    },
+                                    "local": {
+                                      "type": "string",
+                                      "format": "datetime"
+                                    },
+                                    "utc": {
+                                      "type": "string",
+                                      "format": "datetime"
+                                    }
+                                  }
+                                },
+                                "messageCode": {
+                                  "type": "null"
+                                },
+                                "messageType": {
+                                  "type": "null"
+                                },
+                                "message": {
+                                  "type": "null"
+                                }
+                              }
+                            },
+                            "salesEndedMessageData": {
+                              "type": "null"
+                            },
+                            "goodToKnow": {
+                              "type": "object",
+                              "fields": {
+                                "highlights": {
+                                  "type": "object",
+                                  "fields": {
+                                    "ageRestriction": {
+                                      "type": "string"
+                                    },
+                                    "parking": {
+                                      "type": "null"
+                                    },
+                                    "doorTime": {
+                                      "type": "string",
+                                      "format": "datetime"
+                                    },
+                                    "locationType": {
+                                      "type": "string"
+                                    },
+                                    "durationInMinutes": {
+                                      "type": "number"
+                                    },
+                                    "nextAvailableSession": {
+                                      "type": "null"
+                                    }
+                                  }
+                                },
+                                "refundPolicy": {
+                                  "type": "object",
+                                  "fields": {
+                                    "policyType": {
+                                      "type": "string"
+                                    },
+                                    "isRefundAllowed": {
+                                      "type": "boolean"
+                                    },
+                                    "validDays": {
+                                      "type": "number"
+                                    },
+                                    "refundRequestOrganizer": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "seo": {
+                              "type": "object",
+                              "fields": {
+                                "isIndexable": {
+                                  "type": "boolean"
+                                },
+                                "offersSchema": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "fields": {
+                                      "schemaType": {
+                                        "type": "string"
+                                      },
+                                      "priceCurrency": {
+                                        "type": "string"
+                                      },
+                                      "lowPrice": {
+                                        "type": "string",
+                                        "format": "numeric"
+                                      },
+                                      "highPrice": {
+                                        "type": "string",
+                                        "format": "numeric"
+                                      },
+                                      "url": {
+                                        "type": "string"
+                                      },
+                                      "availability": {
+                                        "type": "string"
+                                      },
+                                      "availabilityStarts": {
+                                        "type": "string",
+                                        "format": "datetime"
+                                      },
+                                      "availabilityEnds": {
+                                        "type": "string",
+                                        "format": "datetime"
+                                      },
+                                      "validFrom": {
+                                        "type": "string",
+                                        "format": "datetime"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "messages": {
+                          "type": "record",
+                          "values": {
+                            "type": "string"
+                          }
+                        },
+                        "locale": {
+                          "type": "string"
+                        },
+                        "googleMapsApiKey": {
+                          "type": "string"
+                        },
+                        "error": {
+                          "type": "null"
+                        },
+                        "canonicalUrl": {
+                          "type": "string"
+                        },
+                        "ebHost": {
+                          "type": "string"
+                        },
+                        "query": {
+                          "type": "object",
+                          "fields": {
+                            "slug": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "globalHeaderProps": {
+                          "type": "object",
+                          "fields": {
+                            "env": {
+                              "type": "object",
+                              "fields": {
+                                "serverUrl": {
+                                  "type": "string"
+                                },
+                                "localeInfo": {
+                                  "type": "object",
+                                  "fields": {
+                                    "locale": {
+                                      "type": "string"
+                                    },
+                                    "tld": {
+                                      "type": "string"
+                                    },
+                                    "country_code": {
+                                      "type": "string"
+                                    },
+                                    "default_timezone": {
+                                      "type": "string"
+                                    },
+                                    "locale_name": {
+                                      "type": "string"
+                                    },
+                                    "uses_language_subdirectory": {
+                                      "type": "boolean"
+                                    },
+                                    "localized_language_name": {
+                                      "type": "string"
+                                    },
+                                    "default_language": {
+                                      "type": "string"
+                                    },
+                                    "help_center_language": {
+                                      "type": "string"
+                                    },
+                                    "press_blog_url": {
+                                      "type": "string"
+                                    },
+                                    "country_place_id": {
+                                      "type": "string",
+                                      "format": "numeric"
+                                    },
+                                    "is_default_for_tld": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "logoutUrl": {
+                                  "type": "string"
+                                },
+                                "organizeUrls": {
+                                  "type": "object",
+                                  "fields": {
+                                    "home": {
+                                      "type": "object",
+                                      "fields": {
+                                        "url": {
+                                          "type": "string"
+                                        },
+                                        "gaLabel": {
+                                          "type": "string"
+                                        },
+                                        "label": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "suggested": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "fields": {
+                                          "url": {
+                                            "type": "string"
+                                          },
+                                          "label": {
+                                            "type": "string"
+                                          },
+                                          "gaLabel": {
+                                            "type": "string"
+                                          },
+                                          "accentLink": {
+                                            "type": "boolean"
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                },
+                                "helpUrls": {
+                                  "type": "object",
+                                  "fields": {
+                                    "impressum": {
+                                      "type": "string"
+                                    },
+                                    "home": {
+                                      "type": "string"
+                                    },
+                                    "suggested": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "fields": {
+                                          "url": {
+                                            "type": "string"
+                                          },
+                                          "label": {
+                                            "type": "string"
+                                          },
+                                          "gaLabel": {
+                                            "type": "string"
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "request": {
+                              "type": "object",
+                              "fields": {
+                                "path": {
+                                  "type": "string"
+                                }
+                              }
+                            },
+                            "isHomePage": {
+                              "type": "boolean"
+                            }
+                          }
+                        },
+                        "initialMoreOrganizerEvents": {
+                          "type": "null"
+                        },
+                        "endedSoldOutVariantOverride": {
+                          "type": "null"
+                        },
+                        "debug": {
+                          "type": "boolean"
+                        },
+                        "stage": {
+                          "type": "string"
+                        },
+                        "serverUrl": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "__N_SSP": {
+                      "type": "boolean"
+                    }
+                  }
+                },
+                "page": {
+                  "type": "string"
+                },
+                "query": {
+                  "type": "object",
+                  "fields": {
+                    "slug": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "buildId": {
+                  "type": "string"
+                },
+                "assetPrefix": {
+                  "type": "string"
+                },
+                "isFallback": {
+                  "type": "boolean"
+                },
+                "isExperimentalCompile": {
+                  "type": "boolean"
+                },
+                "gssp": {
+                  "type": "boolean"
+                },
+                "scriptLoader": {
+                  "type": "array"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}
