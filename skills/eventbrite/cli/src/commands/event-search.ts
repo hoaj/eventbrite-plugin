@@ -1,5 +1,6 @@
 import { z } from "zod";
-import { defineCommand } from "../runtime/command";
+import { defineCommand, inputFailure } from "../runtime/command";
+import { Failure } from "../runtime/envelope";
 import searchEvents from "../operations/searchEvents";
 import { at, num } from "../lib/text";
 
@@ -53,6 +54,8 @@ export default defineCommand({
     ),
   }),
   run: async ({ place, keyword, free, from, to, page }, { call }) => {
+    // Eventbrite answers a place it does not know with 404: the user's input (exit 2), as for event show. The daily
+    // check searches a fixed place, so a moved search page stays Drift.
     const { events } = (
       await call(searchEvents, {
         place,
@@ -62,6 +65,9 @@ export default defineCommand({
         // Eventbrite reads a date range only with both ends.
         start_date: from ?? (to ? new Date().toISOString().slice(0, 10) : undefined),
         end_date: to ?? (from ? from.slice(0, 4) + "-12-31" : undefined),
+      }).catch((e) => {
+        if (e instanceof Failure && e.kind === "drift" && e.fingerprint?.endsWith(":http::404")) inputFailure(`Eventbrite knows no place "${place}": copy it from an Eventbrite search address, e.g. denmark--copenhagen.`);
+        throw e;
       })
     ).server.search_data;
     return {
