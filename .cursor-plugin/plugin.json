@@ -1,7 +1,7 @@
 {
   "name": "eventbrite",
   "description": "Search Eventbrite events by place, keyword and date, and read an event's details.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": {
     "name": "hoaj"
   },
