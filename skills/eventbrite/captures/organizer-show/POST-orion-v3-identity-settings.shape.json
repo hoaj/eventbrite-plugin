@@ -1,0 +1,52 @@
+{
+  "operation": "POST /orion/v3/identity/settings",
+  "kind": "rest",
+  "effect": "write",
+  "resourceType": "fetch",
+  "host": "www.eventbrite.com",
+  "method": "POST",
+  "path": "/orion/v3/identity/settings",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "bsp-id": null,
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "body": {
+      "kind": "json",
+      "shape": {
+        "type": "object",
+        "fields": {
+          "local_storage_id": {
+            "type": "string"
+          },
+          "is_logged_in": {
+            "type": "boolean"
+          },
+          "hostname": {
+            "type": "string"
+          },
+          "eb_domain_tld": {
+            "type": "string"
+          },
+          "eb_domain": {
+            "type": "string"
+          },
+          "bsp_id": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "responses": [],
+  "seen": 1,
+  "aborted": 1
+}

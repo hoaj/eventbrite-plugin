@@ -1,0 +1,163 @@
+{
+  "task": "organizer-show",
+  "startPath": "/o/:id",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /o/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/o/:id",
+      "file": "GET-o-id.shape.json",
+      "pages": [
+        "/o/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /api/organizer-profile/rokt/",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/api/organizer-profile/rokt/",
+      "file": "GET-api-organizer-profile-rokt.shape.json",
+      "pages": [
+        "/o/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /consumer-header/api/user",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/consumer-header/api/user",
+      "file": "GET-consumer-header-api-user.shape.json",
+      "pages": [
+        "/o/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /api/organizer-profile/organizers/:id/quality-signals/",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/api/organizer-profile/organizers/:id/quality-signals/",
+      "file": "GET-api-organizer-profile-organizers-id-quality-signals.shape.json",
+      "pages": [
+        "/o/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /api/organizer-profile/organizers/:id/events/",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/api/organizer-profile/organizers/:id/events/",
+      "file": "GET-api-organizer-profile-organizers-id-events.shape.json",
+      "pages": [
+        "/o/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /api/organizer-profile/organizers/:id/follow-status/",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/api/organizer-profile/organizers/:id/follow-status/",
+      "file": "GET-api-organizer-profile-organizers-id-follow-status.shape.json",
+      "pages": [
+        "/o/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /api/organizer-profile/organizers/:id/me",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/api/organizer-profile/organizers/:id/me",
+      "file": "GET-api-organizer-profile-organizers-id-me.shape.json",
+      "pages": [
+        "/o/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /api/organizer-profile/organizers/:id/featured-event",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.eventbrite.com",
+      "path": "/api/organizer-profile/organizers/:id/featured-event",
+      "file": "GET-api-organizer-profile-organizers-id-featured-event.shape.json",
+      "pages": [
+        "/o/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "POST /orion/v3/identity/settings",
+      "kind": "rest",
+      "effect": "write",
+      "method": "POST",
+      "host": "www.eventbrite.com",
+      "path": "/orion/v3/identity/settings",
+      "file": "POST-orion-v3-identity-settings.shape.json",
+      "pages": [
+        "/o/:id"
+      ],
+      "seen": 1,
+      "aborted": 1
+    },
+    {
+      "operation": "POST /switchyard/:id",
+      "kind": "rest",
+      "effect": "write",
+      "method": "POST",
+      "host": "www.eventbrite.com",
+      "path": "/switchyard/:id",
+      "file": "POST-switchyard-id.shape.json",
+      "pages": [
+        "/o/:id"
+      ],
+      "seen": 5,
+      "aborted": 5
+    },
+    {
+      "operation": "GET /cm/:id/translations/en.json",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "cdntranscend.eventbrite.com",
+      "path": "/cm/:id/translations/en.json",
+      "file": "cdntranscend.eventbrite.com-GET-cm-id-translations-en.json.shape.json",
+      "pages": [
+        "/o/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

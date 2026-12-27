@@ -1,9 +1,9 @@
 import { z } from "zod";
 import { defineCommand } from "../runtime/command";
 import searchEvents from "../operations/searchEvents";
+import { at, num } from "../lib/text";
 
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "a date as YYYY-MM-DD");
-const num = (s: string | null | undefined) => (s == null || s === "" || Number.isNaN(Number(s)) ? null : Number(s));
 
 export default defineCommand({
   name: "event search",
@@ -76,8 +76,8 @@ export default defineCommand({
           id: e.id,
           name: e.name,
           summary: e.summary ?? null,
-          start: e.start_time ? `${e.start_date}T${e.start_time}` : e.start_date,
-          end: e.end_date ? (e.end_time ? `${e.end_date}T${e.end_time}` : e.end_date) : null,
+          start: at(e.start_date, e.start_time)!,
+          end: at(e.end_date, e.end_time),
           timezone: e.timezone,
           online: e.is_online_event,
           cancelled: e.is_cancelled ?? null,

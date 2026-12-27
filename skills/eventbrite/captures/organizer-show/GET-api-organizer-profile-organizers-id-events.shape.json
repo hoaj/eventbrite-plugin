@@ -1,0 +1,393 @@
+{
+  "operation": "GET /api/organizer-profile/organizers/:id/events/",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.eventbrite.com",
+  "method": "GET",
+  "path": "/api/organizer-profile/organizers/:id/events/",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "page": {
+          "type": "string"
+        },
+        "pageSize": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "apigw-requestid": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-length": null,
+        "content-type": "application/json",
+        "date": null,
+        "etag": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-eb-origin-id": null,
+        "x-eb-web-build": null,
+        "x-eb-web-digest": null,
+        "x-eb-web-release": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "events": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "id": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "eid": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "eventbrite_event_id": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "start_time": {
+                    "type": "string"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "end_time": {
+                    "type": "string"
+                  },
+                  "timezone": {
+                    "type": "string"
+                  },
+                  "is_online_event": {
+                    "type": "boolean"
+                  },
+                  "is_cancelled": {
+                    "type": "boolean"
+                  },
+                  "is_protected_event": {
+                    "type": "boolean"
+                  },
+                  "hide_start_date": {
+                    "type": "boolean"
+                  },
+                  "hide_end_date": {
+                    "type": "boolean"
+                  },
+                  "summary": {
+                    "type": "string"
+                  },
+                  "language": {
+                    "type": "string"
+                  },
+                  "checkout_flow": {
+                    "type": "string"
+                  },
+                  "published": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "_type": {
+                    "type": "string"
+                  },
+                  "image_id": {
+                    "type": "string"
+                  },
+                  "series_id": {
+                    "type": "null"
+                  },
+                  "primary_organizer_id": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "image": {
+                    "type": "object",
+                    "fields": {
+                      "url": {
+                        "type": "string"
+                      },
+                      "edge_color": {
+                        "type": "string"
+                      },
+                      "image_sizes": {
+                        "type": "object",
+                        "fields": {
+                          "small": {
+                            "type": "string"
+                          },
+                          "medium": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "focal_point": {
+                        "type": "object",
+                        "fields": {
+                          "x": {
+                            "type": "number"
+                          },
+                          "y": {
+                            "type": "number"
+                          }
+                        }
+                      }
+                    },
+                    "optional": [
+                      "focal_point"
+                    ]
+                  },
+                  "primary_venue": {
+                    "type": "object",
+                    "fields": {
+                      "_type": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "id": {
+                        "type": "string",
+                        "format": "numeric"
+                      },
+                      "address": {
+                        "type": "object",
+                        "fields": {
+                          "city": {
+                            "type": "string"
+                          },
+                          "country": {
+                            "type": "string"
+                          },
+                          "region": {
+                            "type": "string"
+                          },
+                          "longitude": {
+                            "type": "string",
+                            "format": "numeric"
+                          },
+                          "latitude": {
+                            "type": "string",
+                            "format": "numeric"
+                          },
+                          "postal_code": {
+                            "type": "string"
+                          },
+                          "address_1": {
+                            "type": "string"
+                          },
+                          "localized_address_display": {
+                            "type": "string"
+                          },
+                          "localized_multi_line_address_display": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "localized_area_display": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "primary_venue_id": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "saves": {
+                    "type": "object",
+                    "fields": {
+                      "saved_by_you": {
+                        "type": "boolean"
+                      }
+                    }
+                  },
+                  "ticket_availability": {
+                    "type": "object",
+                    "fields": {
+                      "is_sold_out": {
+                        "type": "boolean"
+                      },
+                      "is_free": {
+                        "type": "boolean"
+                      },
+                      "has_available_tickets": {
+                        "type": "boolean"
+                      },
+                      "minimum_ticket_price": {
+                        "type": "object",
+                        "fields": {
+                          "currency": {
+                            "type": "string"
+                          },
+                          "major_value": {
+                            "type": "string",
+                            "format": "numeric"
+                          },
+                          "value": {
+                            "type": "number"
+                          },
+                          "display": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "maximum_ticket_price": {
+                        "type": "object",
+                        "fields": {
+                          "currency": {
+                            "type": "string"
+                          },
+                          "major_value": {
+                            "type": "string",
+                            "format": "numeric"
+                          },
+                          "value": {
+                            "type": "number"
+                          },
+                          "display": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "available_minimum_ticket_price": {
+                        "type": "object",
+                        "fields": {
+                          "currency": {
+                            "type": "string"
+                          },
+                          "major_value": {
+                            "type": "string",
+                            "format": "numeric"
+                          },
+                          "value": {
+                            "type": "number"
+                          },
+                          "display": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "available_maximum_ticket_price": {
+                        "type": "object",
+                        "fields": {
+                          "currency": {
+                            "type": "string"
+                          },
+                          "major_value": {
+                            "type": "string",
+                            "format": "numeric"
+                          },
+                          "value": {
+                            "type": "number"
+                          },
+                          "display": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "event_sales_status": {
+                    "type": "object",
+                    "fields": {
+                      "sales_status": {
+                        "type": "string"
+                      },
+                      "message": {
+                        "type": "string"
+                      },
+                      "message_code": {
+                        "type": "string"
+                      },
+                      "message_type": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "urgency_signals": {
+                    "type": "object",
+                    "fields": {
+                      "categories": {
+                        "type": "array"
+                      },
+                      "messages": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "tickets_url": {
+                    "type": "string"
+                  },
+                  "tickets_by": {
+                    "type": "string"
+                  },
+                  "additionalSessionsCount": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            "hasMore": {
+              "type": "boolean"
+            },
+            "total": {
+              "type": "number"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

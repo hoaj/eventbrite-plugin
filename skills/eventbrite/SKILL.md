@@ -1,6 +1,6 @@
 ---
 name: eventbrite
-description: "Use when the user wants to find public Eventbrite events in a place (by keyword, free only or dates) or read one event's price, organiser, venue and description, through the eventbrite CLI. Reads only; no sign-in."
+description: "Use when the user wants to find public Eventbrite events in a place (by keyword, free only or dates), read one event's price, sales window, organiser, venue, lineup, FAQ and agenda, or look up an organiser's profile and upcoming events, through the eventbrite CLI. Reads only; no sign-in."
 ---
 <!-- version: 0.1.0 -->
 
@@ -17,7 +17,9 @@ description: "Use when the user wants to find public Eventbrite events in a plac
 | Command | Flags | Does |
 |---|---|---|
 | `eventbrite event search` | `--place <place>` the place as in Eventbrite's search addresses: denmark--copenhagen, germany--berlin, united-kingdom--london, online<br>`[--keyword <keyword>]` search words, e.g. jazz or stand up comedy<br>`[--free]` only free events<br>`[--from <from>]` first day, YYYY-MM-DD<br>`[--to <to>]` last day, YYYY-MM-DD<br>`[--page <n>]` the page of 20 results, from 1 | Upcoming events in a place, 20 a page, optionally by keyword, free only or between dates |
-| `eventbrite event show` | `--id <id>` the event's id, as `event search` lists it | One event with its price, organiser, venue and description |
+| `eventbrite event show` | `--id <id>` the event's id, as `event search` lists it | One event with its price, sales window, organiser, venue, description, lineup, FAQ and agenda |
+| `eventbrite organizer events` | `--id <id>` the organiser's id, as `event show` gives it (organizer.id)<br>`[--page <n>]` the page of 50 events, from 1 | An organiser's upcoming events with price and sold-out status, 50 a page |
+| `eventbrite organizer show` | `--id <id>` the organiser's id, as `event show` gives it (organizer.id) | An organiser's profile: followers, events and attendees hosted, years, website, social links and bio |
 <!-- commands:end -->
 
 Built-ins: `help` (commands, flags, exit codes as JSON; `<command> --help` prints one command's flags), `check [--op <name>] [--writes]`, `doctor`, `version`, and `login` when the site needs one. Global flags: `--account <id>`, `--confirm`.

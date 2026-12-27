@@ -5,6 +5,8 @@ import { defineOperation } from "../runtime/operation";
 
 const text = z.string().nullable().optional();
 const when = z.object({ timezone: z.string(), local: z.string(), utc: z.string() });
+const flag = z.boolean().nullable().optional();
+const int = z.number().nullable().optional();
 
 export default defineOperation({
   name: "GET /e/:id",
@@ -28,8 +30,25 @@ export default defineOperation({
               url: z.string().min(1),
               status: z.string(),
               isOnline: z.boolean(),
+              locale: text,
+              created: text,
+              ticketsBy: text,
+              hasExternalTickets: flag,
+              eventHasReservedSeating: flag,
+              isTimedEntry: flag,
+              hasDonationTicketsAvailable: flag,
+              seriesId: text,
               organizer: z
-                .object({ id: z.string(), name: z.string(), url: text, verified: z.boolean().nullable().optional() })
+                .object({
+                  id: z.string(),
+                  name: z.string(),
+                  url: text,
+                  verified: flag,
+                  verifiedBadgeType: text,
+                  numEvents: int,
+                  totalAttendees: int,
+                  hostingSince: int,
+                })
                 .nullable()
                 .optional(),
               venue: z
@@ -58,14 +77,41 @@ export default defineOperation({
                 }),
               )
               .optional(),
-            taxonomies: z.object({ category: text, subcategory: text, format: text }).nullable().optional(),
-            structuredContent: z
-              .object({ modules: z.array(z.object({ type: z.string(), text: text })) })
+            goodToKnow: z
+              .object({
+                highlights: z.object({ ageRestriction: text, doorTime: text, durationInMinutes: int }).nullable().optional(),
+                refundPolicy: z.object({ policyType: text, isRefundAllowed: flag, validDays: int }).nullable().optional(),
+              })
               .nullable()
               .optional(),
-            salesStatus: z.object({ salesStatus: text }).nullable().optional(),
+            performers: z
+              .object({ headliners: z.array(z.object({ name: z.string() })).optional(), supporters: z.array(z.object({ name: z.string() })).optional() })
+              .nullable()
+              .optional(),
+            taxonomies: z.object({ category: text, subcategory: text, format: text }).nullable().optional(),
+            structuredContent: z
+              .object({
+                modules: z.array(z.object({ type: z.string(), text: text })),
+                widgets: z
+                  .object({
+                    faqs: z.array(z.object({ question: z.string(), answer: z.string() })).nullable().optional(),
+                    agenda: z
+                      .object({
+                        tabs: z.array(
+                          z.object({ slots: z.array(z.object({ title: z.string(), startTime: text, endTime: text, description: text })) }),
+                        ),
+                      })
+                      .nullable()
+                      .optional(),
+                  })
+                  .nullable()
+                  .optional(),
+              })
+              .nullable()
+              .optional(),
+            salesStatus: z.object({ salesStatus: text, startSalesDate: when.nullable().optional() }).nullable().optional(),
             seo: z
-              .object({ offersSchema: z.array(z.object({ lowPrice: text, highPrice: text, priceCurrency: text })).nullable().optional() })
+              .object({ offersSchema: z.array(z.object({ lowPrice: text, highPrice: text, priceCurrency: text, availability: text, availabilityEnds: text })).nullable().optional() })
               .nullable()
               .optional(),
           }),
