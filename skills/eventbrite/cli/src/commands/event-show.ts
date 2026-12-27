@@ -109,7 +109,8 @@ export default defineCommand({
       price: offer ? { low: num(offer.lowPrice), high: num(offer.highPrice) } : null,
       salesStatus: c.salesStatus?.salesStatus ?? null,
       soldOut: c.salesStatus?.salesStatus ? c.salesStatus.salesStatus === "sold_out" : offer?.availability ? offer.availability === "SoldOut" : null,
-      salesStart: c.salesStatus?.startSalesDate ? tz(c.salesStatus.startSalesDate) : null,
+      // Eventbrite sends 1970-01-01 (the epoch) when the organiser set no sales start.
+      salesStart: c.salesStatus?.startSalesDate && Date.parse(c.salesStatus.startSalesDate.utc) > 0 ? tz(c.salesStatus.startSalesDate) : null,
       salesEnd: offer?.availabilityEnds ?? null,
       url: b.url,
       ticketsUrl: b.url,
