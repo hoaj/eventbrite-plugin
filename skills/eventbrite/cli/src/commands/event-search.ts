@@ -8,7 +8,7 @@ const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "a date as YYYY-MM-DD");
 
 export default defineCommand({
   name: "event search",
-  summary: "Upcoming events in a place, 20 a page, optionally by keyword, free only or between dates",
+  summary: "Upcoming events in a place, 20 a page, optionally by keyword, free or paid only, or between dates",
   args: z.object({
     place: z
       .string()
@@ -16,6 +16,7 @@ export default defineCommand({
       .describe("the place as in Eventbrite's search addresses: denmark--copenhagen, germany--berlin, united-kingdom--london, online"),
     keyword: z.string().min(1).optional().describe("search words, e.g. jazz or stand up comedy"),
     free: z.boolean().default(false).describe("only free events"),
+    paid: z.boolean().default(false).describe("only events with paid tickets"),
     from: date.optional().describe("first day, YYYY-MM-DD"),
     to: date.optional().describe("last day, YYYY-MM-DD"),
     page: z.coerce.number().int().min(1).default(1).describe("the page of 20 results, from 1"),
@@ -53,13 +54,14 @@ export default defineCommand({
       }),
     ),
   }),
-  run: async ({ place, keyword, free, from, to, page }, { call }) => {
+  run: async ({ place, keyword, free, paid, from, to, page }, { call }) => {
+    if (free && paid) inputFailure("Give --free or --paid, not both.");
     // Eventbrite answers a place it does not know with 404: the user's input (exit 2), as for event show. The daily
     // check searches a fixed place, so a moved search page stays Drift.
     const { events } = (
       await call(searchEvents, {
         place,
-        filter: free ? "free--events" : "all-events",
+        filter: free ? "free--events" : paid ? "paid--events" : "all-events",
         q: keyword,
         page: page > 1 ? String(page) : undefined,
         // Eventbrite reads a date range only with both ends.
