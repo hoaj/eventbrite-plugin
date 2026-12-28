@@ -10,13 +10,13 @@ export default defineOperation({
   rest: {
     method: "GET",
     path: "/d/:place/:filter/",
-    // A keyword in q redirects, on the origin, to /d/<place>/<keyword>/ (free--events/<keyword>/), keeping the query.
+    // A keyword in q redirects, on the origin, to /d/<place>/<keyword>/ (free--events/<keyword>/, paid--events/<keyword>/), keeping the query.
     query: (v) => ({ q: v.q, page: v.page, start_date: v.start_date, end_date: v.end_date }),
   },
   html: { fields: { server: { css: "script", jsVar: "__SERVER_DATA__" } } },
   variables: z.object({
     place: z.string().min(1),
-    filter: z.enum(["all-events", "free--events"]),
+    filter: z.enum(["all-events", "free--events", "paid--events"]),
     q: z.string().min(1).optional(),
     page: z.string().optional(),
     start_date: z.string().optional(),

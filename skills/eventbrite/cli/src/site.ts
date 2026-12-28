@@ -8,7 +8,7 @@ export default defineSite({
   plugin: "eventbrite",
   skill: "eventbrite",
   repo: "hoaj/eventbrite-plugin",
-  version: "0.1.3",
+  version: "0.2.0",
   generatedWith: "0.35.6",
   origin: "https://www.eventbrite.com",
   graphqlPath: "/graphql",

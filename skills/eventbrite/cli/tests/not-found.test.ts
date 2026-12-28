@@ -19,7 +19,7 @@ const kind = (p: Promise<unknown>) => p.then(() => "ok", (e) => (e instanceof Fa
 
 describe("a 404 for what the user named is an input error", () => {
   const cases = [
-    ["event search", () => eventSearch.run({ place: "nowhere--atlantis", free: false, page: 1 }, failing("eventbrite:eventbrite:GET /d/{place}/{filter}/:http::404"))],
+    ["event search", () => eventSearch.run({ place: "nowhere--atlantis", free: false, paid: false, page: 1 }, failing("eventbrite:eventbrite:GET /d/{place}/{filter}/:http::404"))],
     ["event show", () => eventShow.run({ id: "123" }, failing("eventbrite:eventbrite:GET /e/{id}:http::404"))],
     ["organizer show", () => organizerShow.run({ id: "1" }, failing("eventbrite:eventbrite:GET /o/{id}:http::404"))],
     ["organizer events", () => organizerEvents.run({ id: "1", page: 1 }, failing("eventbrite:eventbrite:GET /api/organizer-profile/organizers/{id}/events/:http::404"))],
@@ -28,6 +28,26 @@ describe("a 404 for what the user named is an input error", () => {
 
   test("any other Drift stays Drift", async () => {
     expect(await kind(eventShow.run({ id: "123" }, failing("eventbrite:eventbrite:GET /e/{id}:http::410")))).toBe("drift");
-    expect(await kind(eventSearch.run({ place: "denmark--copenhagen", free: false, page: 1 }, failing("eventbrite:eventbrite:GET /d/{place}/{filter}/:zod:server:invalid_type")))).toBe("drift");
+    expect(await kind(eventSearch.run({ place: "denmark--copenhagen", free: false, paid: false, page: 1 }, failing("eventbrite:eventbrite:GET /d/{place}/{filter}/:zod:server:invalid_type")))).toBe("drift");
+  });
+});
+
+describe("event search: price filter", () => {
+  const seen: unknown[] = [];
+  const recording: CommandCtx = {
+    call: (async (_op: unknown, vars: unknown) => {
+      seen.push(vars);
+      return { server: { search_data: { events: { pagination: { page_number: 1, page_count: 1, object_count: 0 }, results: [] } } } };
+    }) as CommandCtx["call"],
+    session: { ids: {} },
+    note: () => {},
+  };
+  test("--paid reads the paid listing, --free the free one", async () => {
+    await eventSearch.run({ place: "copenhagen", free: false, paid: true, page: 1 }, recording);
+    await eventSearch.run({ place: "copenhagen", free: true, paid: false, page: 1 }, recording);
+    expect(seen.map((v) => (v as { filter: string }).filter)).toEqual(["paid--events", "free--events"]);
+  });
+  test("both at once is an input error", async () => {
+    expect(await kind(eventSearch.run({ place: "copenhagen", free: true, paid: true, page: 1 }, recording))).toBe("input");
   });
 });
