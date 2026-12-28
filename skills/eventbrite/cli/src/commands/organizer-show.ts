@@ -11,7 +11,7 @@ export default defineCommand({
   uses: [getOrganizer],
   output: z.object({
     id: z.string().min(1),
-    name: z.string().min(1),
+    name: z.string().nullable(),
     url: z.string().nullable(),
     verified: z.boolean().nullable(),
     image: z.string().nullable(),
@@ -37,7 +37,7 @@ export default defineCommand({
     const socials = Object.fromEntries(Object.entries(rest).filter((e): e is [string, string] => !!e[1]));
     return {
       id: o.id,
-      name: o.name,
+      name: o.name || null,
       url: o.profilePageUrl ?? null,
       verified: o.verified ?? null,
       image: o.avatarUrl ?? null,

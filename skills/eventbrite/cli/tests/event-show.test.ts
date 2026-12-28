@@ -28,3 +28,26 @@ describe("event show: salesStart", () => {
     expect(((await eventShow.run({ id: "1" }, ctx(page(epoch)))) as { salesStart: unknown }).salesStart).toBeNull();
   });
 });
+
+describe("an organiser without a name", () => {
+  const organizer = { id: "42", name: null, url: "https://www.eventbrite.co.uk/o/42", verified: false, verifiedBadgeType: "", numEvents: 7, hostingSince: 4, totalAttendees: 1556 };
+  const withOrganizer = () => {
+    const p = page(at("2026-12-01T10:00:00Z"));
+    (p.next.props.pageProps.context.basicInfo as Record<string, unknown>).organizer = organizer;
+    return p;
+  };
+  test("the event page's Contract accepts it", async () => {
+    const { default: getEvent } = await import("../src/operations/getEvent");
+    expect(getEvent.response.safeParse(withOrganizer()).success).toBe(true);
+  });
+  test("event show prints the organiser with name null", async () => {
+    const r = (await eventShow.run({ id: "1" }, ctx(withOrganizer()))) as { organizer: { id: string; name: unknown } };
+    expect(r.organizer.id).toBe("42");
+    expect(r.organizer.name).toBeNull();
+    expect(eventShow.output!.safeParse(r).success).toBe(true);
+  });
+  test("organizer show's Contract accepts a profile without a name", async () => {
+    const { default: getOrganizer } = await import("../src/operations/getOrganizer");
+    expect(getOrganizer.response.safeParse({ next: { props: { pageProps: { organizer: { id: "42", name: null } } } } }).success).toBe(true);
+  });
+});

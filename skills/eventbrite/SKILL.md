@@ -2,7 +2,7 @@
 name: eventbrite
 description: "Use when the user wants to find public Eventbrite events in a place (by keyword, free or paid only, or dates), read one event's price, sales window, organiser, venue, lineup, FAQ and agenda, or look up an organiser's profile and upcoming events, through the eventbrite CLI. Reads only; no sign-in."
 ---
-<!-- version: 0.2.1 -->
+<!-- version: 0.2.2 -->
 
 # eventbrite
 
