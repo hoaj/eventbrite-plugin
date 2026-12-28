@@ -35,7 +35,7 @@ export default defineCommand({
     organizer: z
       .object({
         id: z.string(),
-        name: z.string(),
+        name: z.string().nullable(),
         url: z.string().nullable(),
         verified: z.boolean().nullable(),
         badge: z.string().nullable(),
@@ -119,7 +119,7 @@ export default defineCommand({
       organizer: o
         ? {
             id: o.id,
-            name: o.name,
+            name: o.name || null,
             url: o.url ?? null,
             verified: o.verified ?? null,
             badge: orNull(o.verifiedBadgeType),

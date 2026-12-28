@@ -17,7 +17,8 @@ export default defineOperation({
         pageProps: z.object({
           organizer: z.object({
             id: z.string().min(1),
-            name: z.string().min(1),
+            // Some organisers have no name (Eventbrite sends null).
+            name: text,
             verified: z.boolean().nullable().optional(),
             avatarUrl: text,
             bio: text,

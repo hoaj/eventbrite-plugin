@@ -41,7 +41,8 @@ export default defineOperation({
               organizer: z
                 .object({
                   id: z.string(),
-                  name: z.string(),
+                  // Some organisers have no name (Eventbrite sends null).
+                  name: text,
                   url: text,
                   verified: flag,
                   verifiedBadgeType: text,
